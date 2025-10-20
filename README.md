@@ -58,7 +58,3 @@ I followed the full analytical process — from data cleaning to visualization o
 - The **top lift value (2.63)** indicated a strong relationship between *The Two Towers* and *The Return of the King*.  
 - *Fight Club* strongly predicted *Pulp Fiction* viewing — showing a behavioral pattern among movie fans.
 
----
-
-## Repository Structure
-
