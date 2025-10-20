@@ -1,6 +1,17 @@
 Association Rules, Unsupervised ML
 ================
 
+# Movie Recommendation system using Market Basket Analysis algorithm
+
+## Contens:
+
+1.  Exploratory Data Analysis of the data
+2.  Transform the data into a transactional format
+3.  Frequency analysis
+4.  Extraction of Association Rules
+5.  Visualization of the rules
+6.  Analyzing past behaviour
+
 ``` r
 # Hide long warning messages
 knitr::opts_chunk$set(warning = FALSE, message = FALSE)
@@ -49,8 +60,6 @@ lapply(packages, library, character.only = TRUE)
     ##  [7] "stringr"   "purrr"     "readr"     "tidyr"     "tibble"    "ggplot2"  
     ## [13] "tidyverse" "dplyr"     "magrittr"  "stats"     "graphics"  "grDevices"
     ## [19] "utils"     "datasets"  "methods"   "base"
-
-# Movie Recommendation system using Market Basket Analysis algorithm
 
 ## Import and EDA of the dataset
 

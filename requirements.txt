@@ -1,0 +1,7 @@
+magrittr
+dplyr
+tidyverse
+arules
+arulesViz
+ggplot2
+knitr
